@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: my-application
+server:
+  port: 8083
